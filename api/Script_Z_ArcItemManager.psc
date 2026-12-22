@@ -1,0 +1,7 @@
+Scriptname Script_Z_ArcItemManager extends Quest
+ObjectReference[] Property WorkbenchREF Auto
+GlobalVariable Property GlobalSettingUseSupplyLine Auto
+WorkshopParentScript Property WorkshopParent Auto
+Keyword Property WorkshopCaravanKeyword Auto
+ObjectReference Function GetDestinationMasterContainer() native
+WorkshopScript Function GetLocalWorkshop() native

@@ -1,0 +1,7 @@
+set_project("EyebotHorizon")
+set_version("1.0.0")
+target("EyebotHorizon")
+    set_kind("phony")
+    on_build(function ()
+        os.execv("pwsh", {"-NoProfile", "-File", "build.ps1", "-Compile"})
+    end)
